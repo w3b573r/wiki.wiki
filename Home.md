@@ -1,7 +1,7 @@
-# Home
+### Welcome to GoIndex Extended WIKI
+**_By [Cheems (AKA Dudoo)](https://github.com/cheems)_**
 
-## Welcome to GoIndex Extended WIKI
-### *By [Cheems (AKA Dudoo)](https://github.com/cheems)*
+***
 
 ![Preview](https://raw.githubusercontent.com/cheems/goindex-extended/master/images/preview.png)
 
