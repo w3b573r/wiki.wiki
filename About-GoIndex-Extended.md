@@ -1,8 +1,20 @@
 ## What is GoIndex?
 
-Goindex, which stands for Google Drive Directory Index, is a serverless Google Drive directory indexing program. Combining the power of Cloudflare Workers and Google Drive, Goindex lets you list your Google Drive files in a form of a directory and download them through a straight chain. The file source can be your Personal Drive, Shared/Team Drives or a folder in your Google Drive. This script was initially written by [Donwa](https://github.com/donwa) and later developed by several developers such as [Yanzai](https://github.com/yanzai).
+GoIndex, which stands for Google Drive Directory Index, is a serverless Google Drive directory indexing program. Combining the power of Cloudflare Workers and Google Drive, Goindex lets you list your Google Drive files in a form of a directory and download them through a straight chain. The file source can be your Personal Drive, Shared/Team Drives or a folder in your Google Drive. This script was initially written by [Donwa](https://github.com/donwa) and later developed by several developers such as [Yanzai](https://github.com/yanzai).
 
 ## What is GoIndex Extended?
+
+GoIndex Extended is yet another GoIndex variant that has a lot of extra features. Some of them can be found below. All the features have been explained on the next page.
+
+ - 🔎 Search function also works for folder root type
+- 🗂️ Support for duplicated file and folder names
+- 🚀 Quick actions tab
+- 🔐 File id encryption
+- 👥 Support for multiple (unlimited) username/password pairs
+- 📚 Ability to download files of Google Workspace apps
+- 🗃️ Ability to change the order which files are listed in
+- 📂 Ability to access/download shortcuts of files and folders
+- 🔡 Support for all characters including slashes('/', '\') and emojies in file/folder names
 
 ## Additional resources
 
