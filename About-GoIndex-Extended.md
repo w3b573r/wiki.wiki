@@ -12,7 +12,7 @@ GoIndex Extended is yet another GoIndex variant that has a lot of extra features
  - 🔐 File id encryption
  - 🖥️ Both Plyr and DPlayer video players
  - 📃 Both VTT and SRT subtitle support
- - 🧾 Multiple subtitle support
+ - 🧾 Support for Multiple subtitles
  - 👥 Support for multiple (unlimited) username/password pairs
  - 📚 Ability to download files of Google Workspace apps
  - 🗃️ Ability to change the order which files are listed in
