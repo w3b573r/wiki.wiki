@@ -19,6 +19,10 @@ GoIndex Extended is yet another GoIndex variant that has a lot of extra features
  - 📂 Ability to access/download shortcuts of files and folders
  - 🔡 Support for all characters including slashes('/', '\') and emojis in file/folder names
 
+## How does it work?
+
+Everything Comes to a Single Piece with the Help of Cloudflare Workers and Google Drive API. Getting Files, Streaming, and Downloading Requests in the Website is Done via Google Drive API Leveraging the Use of Cloudflare Workers. The Google Drive API allows you to create apps that leverage Google Drive cloud storage. You can develop applications that integrate with Google Drive, and create robust functionality in your application using Google Drive API.
+
 ## Additional resources
 
  - [So what is Cloudflare?](https://www.cloudflare.com/learning/what-is-cloudflare/)
