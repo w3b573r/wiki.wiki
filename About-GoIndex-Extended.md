@@ -2,6 +2,8 @@ GoIndex is a serverless application which can index your
 
 ## What is GoIndex?
 
+Goindex, which stands for Google Drive Directory Index, is a serverless Google Drive directory indexing program. It lets you list your Google Drive files in a form of a directory and download them through a straight chain. The file source can be your Personal Drive, Shared/Team Drives or a folder in your Google Drive. This script was initially written by [Donwa](https://github.com/donwa) and later developed by several developers such as [Yanzai](https://github.com/yanzai).
+
 ## What is GoIndex Extended?
 
 ## Additional resources
