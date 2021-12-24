@@ -2,7 +2,7 @@
 
 **_By [Cheems (AKA Dudoo)](https://github.com/cheems)_**
 
-**_Credits: Took some stuff from repos owned by [LeeluPradhan](https://github.com/LeeluPradhan) and [tks18](https://github.com/tks18) for setting up the README.md file and the Wiki. So that credit must be given to them._**
+**_Credits: Took some stuff from repos owned by [LeeluPradhan](https://github.com/LeeluPradhan) and [tks18](https://github.com/tks18) for setting up this Wiki. So that credit must be given to them._**
 ***
 
 ![Preview](https://raw.githubusercontent.com/cheems/goindex-extended/master/images/preview.png)
