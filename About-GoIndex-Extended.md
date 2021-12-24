@@ -28,5 +28,5 @@ Everything Comes to a Single Piece with the Help of Cloudflare Workers and Googl
  - [So what is Cloudflare?](https://www.cloudflare.com/learning/what-is-cloudflare/)
  - [Introducing Cloudflare Workers: Run JavaScript Service Workers at the Edge](https://blog.cloudflare.com/introducing-cloudflare-workers/)
 
-| [Previous](https://github.com/w3b573r/wiki/wiki/About-GoIndex-Extended) | [Next]() |
+| [Previous](https://github.com/w3b573r/wiki/wiki) | [Next]() |
 |------|-----|
