@@ -7,14 +7,17 @@ GoIndex, which stands for Google Drive Directory Index, is a serverless Google D
 GoIndex Extended is yet another GoIndex variant that has a lot of extra features. Some of them can be found below. All the features have been explained on the next page.
 
  - 🔎 Search function also works for folder root type
-- 🗂️ Support for duplicated file and folder names
-- 🚀 Quick actions tab
-- 🔐 File id encryption
-- 👥 Support for multiple (unlimited) username/password pairs
-- 📚 Ability to download files of Google Workspace apps
-- 🗃️ Ability to change the order which files are listed in
-- 📂 Ability to access/download shortcuts of files and folders
-- 🔡 Support for all characters including slashes('/', '\') and emojies in file/folder names
+ - 🗂️ Support for duplicated file and folder names
+ - 🚀 Quick actions tab
+ - 🔐 File id encryption
+ - 🖥️ Both Plyr and DPlayer video players
+ - 📃 Both VTT and SRT subtitle support
+ - 🧾 Multiple subtitle support
+ - 👥 Support for multiple (unlimited) username/password pairs
+ - 📚 Ability to download files of Google Workspace apps
+ - 🗃️ Ability to change the order which files are listed in
+ - 📂 Ability to access/download shortcuts of files and folders
+ - 🔡 Support for all characters including slashes('/', '\') and emojis in file/folder names
 
 ## Additional resources
 
