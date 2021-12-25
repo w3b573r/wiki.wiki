@@ -5,7 +5,7 @@
 **_Credits: Took some stuff from repos owned by [LeeluPradhan](https://github.com/LeeluPradhan) and [tks18](https://github.com/tks18) for setting up this Wiki. So that credit must be given to them._**
 ***
 
-![Preview](https://raw.githubusercontent.com/cheems/goindex-extended/master/images/preview.png)
+![Preview](https://raw.githubusercontent.com/cheems/goindex-extended/master/images/social-image.png)
 
 This wiki explains everything you need to know before deploying your indexer site.
 
