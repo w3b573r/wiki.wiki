@@ -7,3 +7,7 @@ By default, Google Drive API doesn't offer an option to search within folders th
 In this method, ids of all subfolders inside the folder(which is selected as the root) are collected, encrypted and stored in a text file. Then hosted on the internet(GitHub is preferred). Since the content inside the text file is encrypted, nobody is able to read it. When someone triggers the search option, data inside the text file will be fetched and search results will be displayed.
 
 If you need more information on how it works, here you go:
+
+***
+| [Previous](https://github.com/w3b573r/wiki/wiki/About-GoIndex-Extended) | [Next]() |
+|------|-----|
