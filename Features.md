@@ -39,5 +39,5 @@ Reference:
 
 ***
 
-| [Previous](https://github.com/w3b573r/wiki/wiki/About-GoIndex-Extended) | [Next]() |
+| [← Prev](https://github.com/w3b573r/wiki/wiki/About-GoIndex-Extended) | [Next →]() |
 |------|-----|
