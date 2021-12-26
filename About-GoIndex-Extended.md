@@ -30,5 +30,5 @@ Everything Comes to a Single Piece with the Help of Cloudflare Workers and Googl
 
 ***
 
-| [← Previous](https://github.com/w3b573r/wiki/wiki) | [Next →](https://github.com/w3b573r/wiki/wiki/Features) |
+| [← Prev](https://github.com/w3b573r/wiki/wiki) | [Next →](https://github.com/w3b573r/wiki/wiki/Features) |
 |------|-----|
