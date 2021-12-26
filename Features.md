@@ -30,7 +30,7 @@ Previously File ids were stored in the front-end and the reason for it is using 
 
 More info: [Issues/DMCA question](https://github.com/cheems/goindex-extended/issues/24)
 
-### 🔢 File size in 1024 bytes system
+## 🔢 File size in 1024 bytes system
 
 Unlike other indexing programs, this variant shows the file sizes in the commonly used 1024 bytes system.
 
