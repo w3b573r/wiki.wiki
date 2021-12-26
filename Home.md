@@ -19,5 +19,5 @@ You can find the demo sites from here:
 
 ***
 
-| <!-- --> | [Next →](https://github.com/w3b573r/wiki/wiki/About-GoIndex-Extended) |
+| <>Code | [Next →](https://github.com/w3b573r/wiki/wiki/About-GoIndex-Extended) |
 |------|-----|
