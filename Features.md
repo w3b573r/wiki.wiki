@@ -20,6 +20,8 @@ Since this project uses Google Drive API, API limits are applied. Once the numbe
 
 If you are using your own client ID and secret for your index site, then this issue may not occur more often. But if you are using Rclone's Client Id, then there will be more possibility of getting this issue. Because it is already oversubscribed and thousand of requests are made using Rclone client id and secret in each second. Therefore, using your own client ID and secret for making the index site is recommended.
 
+Reference: https://stackoverflow.com/questions/10311969/what-is-the-limit-on-google-drive-api-usage
+
 ***
 
 | [Previous](https://github.com/w3b573r/wiki/wiki/About-GoIndex-Extended) | [Next]() |
