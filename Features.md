@@ -54,7 +54,7 @@ With this index, files created by Google workspace apps such as Google Docs, Goo
 |Google Apps Scripts | json |
 |Google Forms | html/zipped |
 
-🗃️ Ability to change the order which files are listed in
+## 🗃️ Ability to change the order which files are listed in
 
 ***
 
