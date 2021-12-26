@@ -26,9 +26,16 @@ References:
 
 ### 🔐 File id encryption
 
-Previously File ids were stored in the front-end and the reason for it is using them to get results for search queries. Since it may expose the ownership of the files, later this feature was added. This encrypts ids before sending them to the frontend.
+Previously File ids were stored in the front-end and the reason for it is using them to get results for search queries. Since it can expose the owner of the files, later this feature was added. This encrypts ids before sending them to the frontend.
 
 More info: [Issues/DMCA question](https://github.com/cheems/goindex-extended/issues/24)
+
+### 🔢 File size in 1024 bytes system
+
+Unlike other indexing programs, this variant shows the file sizes in the commonly used 1024 bytes system.
+
+Reference:  
+[What is the difference between a kibibyte, a kilobit, and a kilobyte?](https://superuser.com/questions/287498/what-is-the-difference-between-a-kibibyte-a-kilobit-and-a-kilobyte)
 
 ***
 
