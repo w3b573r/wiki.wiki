@@ -24,6 +24,12 @@ References:
 [What is the limit on Google Drive API usage?](https://stackoverflow.com/questions/10311969/what-is-the-limit-on-google-drive-api-usage)  
 [For google suite account, gdrive, better is own client_id or build in rclone?](https://forum.rclone.org/t/for-google-suite-account-gdrive-better-is-own-client-id-or-build-in-rclone/2572)  
 
+## 🖥️ Both Plyr and DPlayer video players
+
+## 📃 Both VTT and SRT subtitle support
+
+## 🧾 Support for Multiple subtitles
+
 ## 🔐 File id encryption
 
 Previously File ids were stored in the front-end and the reason for it is using them to get results for search queries. Since it can expose the owner of the files, later this feature was added. This encrypts ids before sending them to the frontend.
@@ -55,6 +61,18 @@ With this index, files created by Google workspace apps such as Google Docs, Goo
 |Google Forms | html/zipped |
 
 ## 🗃️ Ability to change the order which files are listed in
+
+## 📂 Ability to access/download shortcuts of files and folders
+
+## 🦠 Ability to download files which Google has flagged as a virus (can be disabled)
+
+## 🗑️ Ability to download trashed files (can be disabled)
+
+## 🔡 Support for all characters including slashes('/', '\') and emojies in file/folder names
+
+## 📅 Shows modified date & time in your local time
+
+## 🕒 Modified time displaying issue on Safari browser and browsers on iOS has been fixed
 
 ***
 
