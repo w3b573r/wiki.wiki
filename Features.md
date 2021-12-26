@@ -37,6 +37,25 @@ Unlike other indexing programs, this variant shows the file sizes in the commonl
 Reference:  
 [What is the difference between a kibibyte, a kilobit, and a kilobyte?](https://superuser.com/questions/287498/what-is-the-difference-between-a-kibibyte-a-kilobit-and-a-kilobyte)
 
+## 👥 Support for multiple (unlimited) username/password pairs
+
+This feature lets you create multiple(unlimited) username/password pairs for a single root.
+
+## 📚 Ability to download files of Google Workspace apps in all available formats
+
+With this index, files created by Google workspace apps such as Google Docs, Google Sheets, Jamboard documents and etc. can be downloaded in available formats.
+| Type | Available Formats |
+|------|-----|
+| Google Documents | docx, odt, rtf, pdf, plain text, html, html/zipped, epub  |
+| Google Spreadsheets | xlsx, ods, csv, pdf, html/zipped |
+| Google Presentations | pptx, odp, pdf, plain text |
+| Google Drawings | pdf, jpg, png, svg |
+| Google Jamboards | pdf |
+|Google Apps Scripts | json |
+|Google Forms | html/zipped |
+
+🗃️ Ability to change the order which files are listed in
+
 ***
 
 | [← Prev](https://github.com/w3b573r/wiki/wiki/About-GoIndex-Extended) | [Next →]() |
