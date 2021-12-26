@@ -24,6 +24,12 @@ References:
 [What is the limit on Google Drive API usage?](https://stackoverflow.com/questions/10311969/what-is-the-limit-on-google-drive-api-usage)  
 [For google suite account, gdrive, better is own client_id or build in rclone?](https://forum.rclone.org/t/for-google-suite-account-gdrive-better-is-own-client-id-or-build-in-rclone/2572)  
 
+### 🔐 File id encryption
+
+Previously File ids were stored in the front-end and the reason for it is using them to get results for search queries. Since it may expose the ownership of the files, later this feature was added. This encrypts ids before sending them to the frontend.
+
+More info: [Issues/DMCA question](https://github.com/cheems/goindex-extended/issues/24)
+
 ***
 
 | [Previous](https://github.com/w3b573r/wiki/wiki/About-GoIndex-Extended) | [Next]() |
