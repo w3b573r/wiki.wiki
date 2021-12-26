@@ -1,6 +1,6 @@
 GoIndex Extended has a lot of extra features that cannot be seen in other GoIndex variants. And also a lot of features are on their way. Here you can find what features this variant has and how they would be helpful.
 
-### 🔎 Search Function for both Drive and Folder root types
+## 🔎 Search Function for both Drive and Folder root types
 
 By default, Google Drive API doesn't offer an option to search within folders that has multiple levels. That's why the search option in other GoIndex variants doesn't give results when working with folder root type. But this project uses a workaround that lets users use the search option even with folder root type.
 
@@ -8,13 +8,13 @@ In this method, ids of all subfolders inside the folder(which is selected as the
 
 If you need more information on how it works, here you go:
 
-### 🗂️ Support for duplicated file and folder names
+## 🗂️ Support for duplicated file and folder names
 
 In Google Drive, folders are also treated as a kind of file type. To make the explanation clear, "files" is used to mention both files and folders.
 
 When there are multiple files with the same name, it is not possible to access data inside each of them. Instead, it shows the same content even different files are selected. This happens because all files are accessed with an URL. When multiple files have the same name, clicking on them will take you to the same destination which has the same URL. To avoid this issue, when there are multiple files found in a directory, GoIndex Extended assigns a unique id to each file and appends that ID to the URL of them in order to identify which item is requested to access. This ID assignment is only done on the front end. So, files on your Google Drive won't be renamed.
 
-### ⌛ Ability to force the index to load (can be disabled)
+## ⌛ Ability to force the index to load (can be disabled)
 
 Since this project uses Google Drive API, API limits are applied. Once the number of requests made within a time period is exceeded the API limit, API returns an error. That's why the index suddenly stops loading. if you enable this force loading feature, the index will wait until it receives a successful response from the API. That's why sometimes index site takes a little longer to load. This may minimize the loading errors but may increase the loading time.
 
@@ -24,7 +24,7 @@ References:
 [What is the limit on Google Drive API usage?](https://stackoverflow.com/questions/10311969/what-is-the-limit-on-google-drive-api-usage)  
 [For google suite account, gdrive, better is own client_id or build in rclone?](https://forum.rclone.org/t/for-google-suite-account-gdrive-better-is-own-client-id-or-build-in-rclone/2572)  
 
-### 🔐 File id encryption
+## 🔐 File id encryption
 
 Previously File ids were stored in the front-end and the reason for it is using them to get results for search queries. Since it can expose the owner of the files, later this feature was added. This encrypts ids before sending them to the frontend.
 
