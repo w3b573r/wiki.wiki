@@ -26,6 +26,8 @@ References:
 
 ## 🚀 Quick actions tab
 
+The quick action tab lets users copy URLs of desired files, open them in a new tab and download files directly. When clicking on multimedia files, the index will provide a preview instead of letting users download them. In such cases, the quick actions tab would be very helpful.
+
 ## 🔐 File id encryption
 
 Previously File ids were stored in the front-end and the reason for it is using them to get results for search queries. Since it can expose the owner of the files, later this feature was added. This encrypts ids before sending them to the frontend.
@@ -34,7 +36,15 @@ More info: [Issues/DMCA question](https://github.com/cheems/goindex-extended/iss
 
 ## 🖥️ Both Plyr and DPlayer video players
 
+GoIndex Extended supports both Plyr and DPlayer HTML5 video players. Since Plyr cannot play video formats like FLV, DPlayer is included. And also, it is possible to assign certain video formats to a specific video player. Then others will be played with the other video player. By default, videos with FLV extension are assigned to DPlayer since they cannot be played with Plyr.
+
 ## 📃 Both VTT and SRT subtitle support
+
+Unlike other GoIndex variants, GoIndex Extended supports both VTT and SRT subtitle formats. It lets you set the default subtitle format. But if you want a single video to use the other format, you can override the default subtitle format with the file name of the specific video.
+
+For example, suppose you selected the VTT subtitle format as default. Then video player will check for any available VTT subtitle files before playing the video selected. But suppose one video file in your index only has SRT subtitles and the video player doesn't load it. Then the only thing you need to do is append ".sub-srt" to the file name of that video file. Then the player will identify which subtitle format it should check for and it will load the desired subtitle file.
+
+`sample video.mp4` --> `sample video.sub-srt.mp4`
 
 ## 🧾 Support for Multiple subtitles
 
