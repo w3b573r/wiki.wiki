@@ -46,7 +46,22 @@ For example, suppose you selected the VTT subtitle format as default. Then video
 
 `sample video.mp4` --> `sample video.sub-srt.mp4`
 
+Usage of this option is well explained on this page:
+
 ## 🧾 Support for Multiple subtitles
+
+With GoIndex Extended, you can also assign multiple subtitles to a single video file. Suppose you have multiple subtitles in different languages for a video file. Then you can specify which languages are available in the file name of the video file. Then video player will check and load all the subtitle files specified.
+
+Example scenario:
+You got subtitles for "sample video.mp4" in four different languages such that English, Dutch, Spanish and Russian, then file names of the video file and subtitles should be renamed like below.
+```
+sample video.mp4   ------------------->   sample video.sublang-en-nl-es-ru.mp4
+english sub for sample video.srt   --->   sample video-en.srt
+dutch sub for sample video.srt   ----->   sample video-nl.srt
+spanish sub for sample video.srt   --->   sample video-es.srt
+russian sub for sample video.srt   --->   sample video-ru.srt
+```
+A full explanation of this option can be found here:
 
 ## 🔢 File size in 1024 bytes system
 
