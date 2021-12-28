@@ -14,7 +14,7 @@ In Google Drive, folders are also treated as a kind of file type. To make the ex
 
 When there are multiple files with the same name, it is not possible to access data inside each of them. Instead, it shows the same content even different files are selected. This happens because all files are accessed with an URL. When multiple files have the same name, clicking on them will take you to the same destination which has the same URL. To avoid this issue, when there are multiple files found in a directory, GoIndex Extended assigns a unique id to each file and appends that ID to the URL of them in order to identify which item is requested to access. This ID assignment is only done on the front end. So, files on your Google Drive won't be renamed.
 
-## ⌛ Ability to force the index to load (can be disabled)
+## ⌛ Ability to force the index to load
 
 Since this project uses Google Drive API, API limits are applied. Once the number of requests made within a time period is exceeded the API limit, API returns an error. That's why the index suddenly stops loading. if you enable this force loading feature, the index will wait until it receives a successful response from the API. That's why sometimes index site takes a little longer to load. This may minimize the loading errors but may increase the loading time.
 
@@ -61,7 +61,7 @@ dutch sub for sample video.srt   ----->   sample video-nl.srt
 spanish sub for sample video.srt   --->   sample video-es.srt
 russian sub for sample video.srt   --->   sample video-ru.srt
 ```
-A full explanation of this option and language codes can be found here:
+A full explanation of the usage of this option and language codes can be found here:
 
 ## 🔢 File size in 1024 bytes system
 
