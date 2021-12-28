@@ -61,7 +61,7 @@ dutch sub for sample video.srt   ----->   sample video-nl.srt
 spanish sub for sample video.srt   --->   sample video-es.srt
 russian sub for sample video.srt   --->   sample video-ru.srt
 ```
-A full explanation of this option can be found here:
+A full explanation of this option and language codes can be found here:
 
 ## 🔢 File size in 1024 bytes system
 
