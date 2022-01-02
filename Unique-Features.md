@@ -89,17 +89,27 @@ With this index, files created by Google workspace apps such as Google Docs, Goo
 
 ## 🗃️ Ability to change the order which files are listed in
 
+With this GoIndex, you can change the sorting method. You can sort the index by either file name or modified time.
+
 ## 📂 Ability to access/download shortcuts of files and folders
 
-## 🦠 Ability to download files which Google has flagged as a virus (can be disabled)
+Unlike other GoIndex variants, this index lets users access content inside shortcuts created in your Google Drive.
+
+## 🦠 Ability to download files that Google has flagged as a virus
+
+You can make files that Google has flagged as a virus downloadable. If you need to prevent users from downloading such files, you can disable this option.
 
 ## 🗑️ Ability to download trashed files (can be disabled)
 
+In the same way the previously mentioned option works, you can let users access files that are currently available in the trash bin. If you enable this feature, trashed files will appear in locations they were at before being deleted.
+
 ## 🔡 Support for all characters including slashes('/', '\') and emojies in file/folder names
+
+None of the GoIndex variants available on the internet supports characters like backward/forward slashes but this one. GoIndex Extended supports all the characters including slashes, other symbols and emojis.
 
 ## 📅 Shows modified date & time in your local time
 
-## 🕒 Modified time displaying issue on Safari browser and browsers on iOS has been fixed
+You may have already spotted that other GoIndex variants you have tried don't show the modified date and time of files in your local time. But GoIndex Extended can show the modified date and time in your local time.
 
 ***
 
